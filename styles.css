@@ -82,3 +82,6 @@ nav a:not(.btn):hover{color:var(--accent)}
   .hero{padding:56px 0 48px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+.muted{color:var(--muted)}
+.tags.big li{font-size:.9rem;padding:6px 14px}
